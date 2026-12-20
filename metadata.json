@@ -1,0 +1,6 @@
+{
+  "name": "Dial Sevilla FM",
+  "description": "Mapa interactivo de emisoras FM en la provincia de Sevilla y calculador de frecuencias libres para transmisor FM de coche según ruta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
